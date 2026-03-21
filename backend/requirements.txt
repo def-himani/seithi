@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pydantic-settings
+python-dotenv
+httpx
+apscheduler
+feedparser
+trafilatura
+asyncpg
+google-genai
+upstash-redis
+python-dateutil
+pgvector
+langdetect

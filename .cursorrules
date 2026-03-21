@@ -1,0 +1,13 @@
+Project: Seithi AI News Platform
+
+Core rules:
+- Never overwrite `.env` or `.env.local` if they already exist.
+- Always update `backend/requirements.txt` when adding Python packages.
+- Always update `frontend/package.json` when adding npm packages.
+- Keep Hin chat stateless in frontend state only; do not persist chat messages to DB.
+- Use Gemini embedding dimension `768` consistently in backend and database code.
+- Default UI mode is dark.
+
+Decisions log:
+- 2026-03-20: Initial project scaffold started from empty repository.
+- 2026-03-20: Full stack implemented — FastAPI + asyncpg/pgvector + Gemini + ingestion scheduler; Next.js three-panel UI with Hin (Zustand-only), TanStack Query feed, Supabase auth + comment Realtime; SQL in `supabase/schema.sql`; placeholders in `createClient()` allow `next build` without `.env.local`.
